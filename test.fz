@@ -1,0 +1,32 @@
+tamsayi a = 10
+tamsayi b = 3
+
+eger (a > b) {
+    yaz("a buyuktur b")
+}
+degilse {
+    yaz("b buyuktur a")
+}
+
+tamsayi sayi = 5
+tamsayi sonuc = 1
+iken (sayi > 0) {
+    sonuc = sonuc * sayi
+    sayi = sayi - 1
+}
+yaz("5 faktoriyel:")
+yaz(sonuc)
+
+tamsayi toplam = 0
+tekrarla (tamsayi i = 1; i <= 10; i = i + 1) {
+    toplam = toplam + i
+}
+yaz("1den 10a toplam:")
+yaz(toplam)
+
+fonksiyon topla(tamsayi x tamsayi y) {
+    dondur x + y
+}
+tamsayi netice = topla(4, 6)
+yaz("4 + 6 =")
+yaz(netice)
